@@ -18,7 +18,10 @@
     main { max-width:720px; margin:0 auto; padding:24px 16px; }
     h1 { font-size:1.6rem; margin:0 0 4px; }
     h2 { font-size:1.25rem; margin:0; }
-    h3 { font-size:1rem; margin:20px 0 4px; }
+    h3 { font-size:1rem; margin:16px 0 4px; }
+    section.info { margin:0 0 24px; }
+    section.info > h2 { margin:0 0 8px; }
+    .qa { margin:0 0 10px; }
     a { color:var(--link); }
     .intro { color:var(--muted); margin:0 0 20px; }
     .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin:0 0 16px; overflow-wrap:anywhere; }
@@ -27,42 +30,59 @@
     .desc { margin:2px 0 0; color:var(--muted); }
     .btn { display:inline-block; background:var(--btn); color:var(--btntext); text-decoration:none; font-weight:600; padding:10px 16px; border-radius:10px; }
     .links { font-size:.95rem; margin-bottom:0; }
-    .support p { margin:4px 0; }
     footer { text-align:center; color:var(--muted); font-size:.9rem; padding:8px 16px 32px; }
   </style>
 </head>
 <body>
   <main>
     <h1>bitwigblazer apps</h1>
-    <p class="intro">Apps by bitwigblazer. Support: <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
+    <p class="intro">Apps by bitwigblazer. Thank you for using our apps! This page has support information, answers to common questions and contact details.</p>
 
     <section class="card" id="wiznomad">
       <div class="head"><img src="icons/wiznomad.png" width="64" height="64" alt="" /><div><h2>WizNomad</h2><p class="desc">Currency converter, tip &amp; bill split, time zones, sizes &amp; units for travellers</p></div></div>
       <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.wiznomad">Get it on Google Play</a></p>
-      <p class="links"><a href="https://bhchia.github.io/wiznomad-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wiznomad-legal/terms-of-use">Terms of Use</a> · <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
+      <p class="links"><a href="https://bhchia.github.io/wiznomad-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wiznomad-legal/terms-of-use">Terms of Use</a></p>
     </section>
 
     <section class="card" id="wizsplit">
       <div class="head"><img src="icons/wizsplit.png" width="64" height="64" alt="" /><div><h2>WizSplit</h2><p class="desc">Split bills with groups &amp; friends: by items, with tax &amp; tip. See who owes you.</p></div></div>
       <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.wizsplit">Get it on Google Play</a></p>
-      <p class="links"><a href="https://bhchia.github.io/wizsplit-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wizsplit-legal/terms-of-use">Terms of Use</a> · <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
+      <p class="links"><a href="https://bhchia.github.io/wizsplit-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wizsplit-legal/terms-of-use">Terms of Use</a></p>
     </section>
 
     <section class="card" id="mycalc">
       <div class="head"><img src="icons/mycalc.png" width="64" height="64" alt="" /><div><h2>MyCalc</h2><p class="desc">Calculator and currency converter</p></div></div>
       <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.mycalc">Get it on Google Play</a></p>
-      <div class="support">
-        <h3>Welcome</h3>
-        <p>Thank you for using <strong>MyCalc</strong>! This page provides support information, troubleshooting help, and contact details.</p>
-        <h3>Contact Support</h3>
-        <p>If you encounter issues or have questions, feel free to reach out:</p>
-        <ul><li>Email: <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></li></ul>
-        <h3>Frequently Asked Questions</h3>
-        <p><strong>1. The app doesn't display ads properly.</strong><br />Ensure you have a stable internet connection. Some ad formats may load slower depending on network availability.</p>
-        <p><strong>2. Can I use MyCalc offline?</strong><br />Yes. All core calculator functions work offline, except that there is no real time update for currency exchange rate.</p>
-        <h3>Privacy Policy and Terms of Use</h3>
-        <p>You can view the privacy policy and terms of use here: <a href="https://bhchia.github.io/mycalc-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/mycalc-legal/terms-of-use">Terms of Use</a></p>
-      </div>
+      <p class="links"><a href="https://bhchia.github.io/mycalc-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/mycalc-legal/terms-of-use">Terms of Use</a></p>
+    </section>
+
+    <section class="info" id="support">
+      <h2>Contact support</h2>
+      <p>If you have a problem or a question about any of our apps, email <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a>. Please say which app, your phone model and Android version.</p>
+    </section>
+
+    <section class="info" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>WizNomad</h3>
+      <p class="qa"><strong>Does WizNomad work offline?</strong><br />Yes. Convert uses the last exchange rates saved on your phone, and the time zones work offline too. Rates update when you have a connection.</p>
+      <p class="qa"><strong>How do I remove ads?</strong><br />Buy WizNomad Pro (US$4.99, one payment, yours for life) or a Trip Pass (US$1.99, no ads for 30 days).</p>
+      <p class="qa"><strong>Can I restore my purchase on a new phone?</strong><br />Pro can be restored on any phone with the same Google account. A Trip Pass cannot be restored on another phone.</p>
+      <p class="qa"><strong>Where is my data stored?</strong><br />Only on your phone. There is no account, and nothing you type is uploaded.</p>
+      <h3>WizSplit</h3>
+      <p class="qa"><strong>Does WizSplit work offline?</strong><br />Yes. Splitting bills works without a connection, and your bills and groups are saved on your phone.</p>
+      <p class="qa"><strong>How do I remove ads?</strong><br />Buy WizSplit Pro: one payment of US$4.99, yours for life. It also gives you export to CSV or PDF and colour themes. Splitting, groups and balances stay free.</p>
+      <p class="qa"><strong>Can I get Pro back on a new phone?</strong><br />Yes. Pro belongs to your Google Play account: install WizSplit with the same account and Pro is restored when the app starts.</p>
+      <p class="qa"><strong>Where is my data stored?</strong><br />Only on your phone. There is no account, and your bills are not uploaded.</p>
+      <h3>MyCalc</h3>
+      <p class="qa"><strong>The app doesn't display ads properly.</strong><br />Ensure you have a stable internet connection. Some ad formats may load slower depending on network availability.</p>
+      <p class="qa"><strong>Can I use MyCalc offline?</strong><br />Yes. All core calculator functions work offline, except that there is no real time update for currency exchange rate.</p>
+    </section>
+
+    <section class="info" id="privacy">
+      <h2>Privacy</h2>
+      <p>WizNomad: <a href="https://bhchia.github.io/wiznomad-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wiznomad-legal/terms-of-use">Terms of Use</a><br />
+      WizSplit: <a href="https://bhchia.github.io/wizsplit-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wizsplit-legal/terms-of-use">Terms of Use</a><br />
+      MyCalc: <a href="https://bhchia.github.io/mycalc-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/mycalc-legal/terms-of-use">Terms of Use</a></p>
     </section>
   </main>
   <footer>© bitwigblazer</footer>
