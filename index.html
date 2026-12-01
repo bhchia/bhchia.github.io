@@ -3,85 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MyCalc App Support</title>
+  <meta name="color-scheme" content="light dark" />
+  <title>bitwigblazer apps</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f9f9f9;
-      color: #333;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
+    :root { --bg:#f4f6f8; --card:#fff; --text:#1d2430; --muted:#566070; --link:#0b5cad; --line:#dde2e8; --btn:#0b5cad; --btntext:#fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#12161c; --card:#1b212a; --text:#e8ecf1; --muted:#a6b0bd; --link:#8ec2ff; --line:#2c3541; --btn:#8ec2ff; --btntext:#0b1520; }
     }
-    header {
-      background: #4a90e2;
-      color: #fff;
-      padding: 20px;
-      text-align: center;
-    }
-    .container {
-      max-width: 800px;
-      margin: 30px auto;
-      padding: 20px;
-      background: #fff;
-      border-radius: 10px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
-    h1, h2 {
-      color: #4a90e2;
-    }
-    a {
-      color: #4a90e2;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 0.9rem;
-      color: #777;
-    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+    main { max-width:720px; margin:0 auto; padding:24px 16px; }
+    h1 { font-size:1.6rem; margin:0 0 4px; }
+    h2 { font-size:1.25rem; margin:0; }
+    h3 { font-size:1rem; margin:20px 0 4px; }
+    a { color:var(--link); }
+    .intro { color:var(--muted); margin:0 0 20px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin:0 0 16px; overflow-wrap:anywhere; }
+    .head { display:flex; gap:14px; align-items:center; }
+    .head img { border-radius:14px; flex:none; }
+    .desc { margin:2px 0 0; color:var(--muted); }
+    .btn { display:inline-block; background:var(--btn); color:var(--btntext); text-decoration:none; font-weight:600; padding:10px 16px; border-radius:10px; }
+    .links { font-size:.95rem; margin-bottom:0; }
+    .support p { margin:4px 0; }
+    footer { text-align:center; color:var(--muted); font-size:.9rem; padding:8px 16px 32px; }
   </style>
 </head>
 <body>
-  <header>
-    <h1>MyCalc - App Support</h1>
-  </header>
+  <main>
+    <h1>bitwigblazer apps</h1>
+    <p class="intro">Apps by bitwigblazer. Support: <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
 
-  <div class="container">
-    <h2>Welcome</h2>
-    <p>
-      Thank you for using <strong>MyCalc</strong>! This page provides support information, troubleshooting help, and contact details.
-    </p>
+    <section class="card" id="wiznomad">
+      <div class="head"><img src="icons/wiznomad.png" width="64" height="64" alt="" /><div><h2>WizNomad</h2><p class="desc">Currency converter, tip &amp; bill split, time zones, sizes &amp; units for travellers</p></div></div>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.wiznomad">Get it on Google Play</a></p>
+      <p class="links"><a href="https://bhchia.github.io/wiznomad-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wiznomad-legal/terms-of-use">Terms of Use</a> · <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
+    </section>
 
-    <h2>Contact Support</h2>
-    <p>
-      If you encounter issues or have questions, feel free to reach out:
-    </p>
-    <ul>
-      <li>Email: <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></li>
-    </ul>
+    <section class="card" id="wizsplit">
+      <div class="head"><img src="icons/wizsplit.png" width="64" height="64" alt="" /><div><h2>WizSplit</h2><p class="desc">Split bills with groups &amp; friends: by items, with tax &amp; tip. See who owes you.</p></div></div>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.wizsplit">Get it on Google Play</a></p>
+      <p class="links"><a href="https://bhchia.github.io/wizsplit-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/wizsplit-legal/terms-of-use">Terms of Use</a> · <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></p>
+    </section>
 
-    <h2>Frequently Asked Questions</h2>
-    <p><strong>1. The app doesn't display ads properly.</strong><br />
-      Ensure you have a stable internet connection. Some ad formats may load slower depending on network availability.
-    </p>
-    <p><strong>2. Can I use MyCalc offline?</strong><br />
-      Yes. All core calculator functions work offline, except that there is no real time update for currency exchange rate. 
-    </p>
-
-    <h2>Privacy Policy and Terms of Use</h2>
-    <p>
-      You can view the privacy policy and terms of use here:
-      <a href="https://bhchia.github.io/mycalc-legal/privacy-policy">Privacy Policy</a> ·
-      <a href="https://bhchia.github.io/mycalc-legal/terms-of-use">Terms of Use</a>
-    </p>
-  </div>
-
-  <footer>
-    © <span id="year"></span> MyCalc by Bitwigblazer. All rights reserved.
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+    <section class="card" id="mycalc">
+      <div class="head"><img src="icons/mycalc.png" width="64" height="64" alt="" /><div><h2>MyCalc</h2><p class="desc">Calculator and currency converter</p></div></div>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.bitwigblazer.mycalc">Get it on Google Play</a></p>
+      <div class="support">
+        <h3>Welcome</h3>
+        <p>Thank you for using <strong>MyCalc</strong>! This page provides support information, troubleshooting help, and contact details.</p>
+        <h3>Contact Support</h3>
+        <p>If you encounter issues or have questions, feel free to reach out:</p>
+        <ul><li>Email: <a href="mailto:bitwigblazer@gmail.com">bitwigblazer@gmail.com</a></li></ul>
+        <h3>Frequently Asked Questions</h3>
+        <p><strong>1. The app doesn't display ads properly.</strong><br />Ensure you have a stable internet connection. Some ad formats may load slower depending on network availability.</p>
+        <p><strong>2. Can I use MyCalc offline?</strong><br />Yes. All core calculator functions work offline, except that there is no real time update for currency exchange rate.</p>
+        <h3>Privacy Policy and Terms of Use</h3>
+        <p>You can view the privacy policy and terms of use here: <a href="https://bhchia.github.io/mycalc-legal/privacy-policy">Privacy Policy</a> · <a href="https://bhchia.github.io/mycalc-legal/terms-of-use">Terms of Use</a></p>
+      </div>
+    </section>
+  </main>
+  <footer>© bitwigblazer</footer>
 </body>
 </html>
